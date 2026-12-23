@@ -1,2 +1,102 @@
-# perch
-Small always-on-top widgets for single-screen Windows setups
+# Perch
+
+**A small project that attempts to solve the everyday problems of working and playing on a single monitor.**
+
+With one screen, everything competes for the same space. Checking a song, a message or a video means leaving your game or your canvas, finding the right window, and finding your way back. Splitting the screen doesn't help much when the thing you're doing needs all of it.
+
+Perch puts those small things on top instead. It is a set of lightweight widgets for Windows that sit over whatever you have open, whether that is a game, Photoshop or a spreadsheet. The ones that are on from the start stay hidden until they have something to show, and you choose which others to add.
+
+![A game-like evening scene with a one-line message at the top left, a song playing at the top right with a red microphone dot beside it, and a frame rate counter at the bottom left](images/playing.png)
+
+**[Download the latest version](https://github.com/bo3supersniper/perch/releases/latest)** · Windows 10 or 11, 64-bit · Free
+
+> Perch is early and made by one person. It has mostly been used on a single Windows 11 PC, so expect a few rough edges, and please [report what you find](https://github.com/bo3supersniper/perch/issues).
+
+## What it does
+
+### Stay where you are
+
+- **Video:** start picture-in-picture in your browser and the player snaps into a spot you choose. It is your browser's own player, so your logins and extensions keep working. There is also a simple built-in player for YouTube, Twitch or any link, without extensions.
+- **Music:** see what's playing, with play, skip and seek controls. It hides a minute after you pause, and ignores browsers unless you tell it not to.
+- **Message Line:** each Windows notification becomes one thin line that fades after a few seconds. Press a shortcut to see the ones you missed. Larger cards are available if you prefer them.
+- **Volume:** change the volume of each app without opening Windows' mixer.
+
+### For games
+
+- **FPS:** frame rate, 1% low and a frame-time graph.
+- **Recap:** when you close a game, a short card shows how long you played, your average FPS if the FPS widget is on, how many messages arrived and how often you switched away. It recognizes games installed through Steam, Epic, Riot, Xbox, GOG and EA, plus Roblox and Minecraft, and you can add others.
+
+![The list of missed messages next to a recap card showing 1 hour 24 minutes played, 143 FPS on average and 3 messages](images/after.png)
+
+### For design and desk work
+
+- **Color picker:** magnify any pixel on screen and click to copy it as HEX, RGB or HSL. Your last 12 colors are kept.
+- **Note, Timer and Clock:** a sticky note, a countdown and the time.
+
+![A poster design with the color picker magnifying the edge of a teal circle, a palette of recent colors and a sticky note](images/design.png)
+
+### Good to know at a glance
+
+- **Mic and camera dots:** a red dot while an app is using your microphone, and a blue one for your camera.
+- **System:** CPU, GPU and memory use.
+
+Every widget can be moved, resized and made see-through, and clicks can pass through to the app below. There are five color themes, and widgets can be limited to a single app.
+
+![Overlay mode, with outlines and small toolbars around each widget and a dock for adding more](images/arrange.png)
+
+<sub>Pictures are drawn by Perch itself, using sample content on made-up backgrounds.</sub>
+
+## Install
+
+1. Download **`Perch-portable.zip`** from the [latest release](https://github.com/bo3supersniper/perch/releases/latest). The other files there are used by Perch to update itself.
+2. Extract the whole folder somewhere you can write to, such as your Desktop.
+3. Run **`Perch.exe`**. There is no installer and no account.
+
+**Windows may say "Windows protected your PC".** Perch doesn't have a paid code-signing certificate, so Windows doesn't recognize it. If you downloaded it from this page and are happy to continue, choose **More info**, then **Run anyway**.
+
+The first time it starts, Perch opens overlay mode so you can choose and place your widgets. After that it stays near the clock: click its icon to arrange widgets, or right-click it for settings.
+
+## Shortcuts
+
+| Keys | Action |
+|---|---|
+| `Ctrl` `Alt` `O` | Arrange widgets |
+| `Ctrl` `Alt` `H` | Hide or show everything |
+| `Ctrl` `Alt` `K` | Play or pause the video |
+| `Ctrl` `Alt` `M` | Show the messages you missed |
+| `Ctrl` `Alt` `X` | Pick a color |
+
+You can change all of them in **Settings > Shortcuts**.
+
+## Setting up messages and FPS
+
+**Messages** come from Windows, so notifications need to be on in Windows and in the app that sends them. Perch shows what the notification says. It can't open the conversation or send a reply.
+
+**FPS** needs permission once, because Windows only shares frame timing with administrators. When you add the widget, Windows asks you to approve a small helper, which is placed in Program Files. It runs only while the FPS widget is in use, and you can remove it from the tray menu.
+
+## Limits
+
+- Games need to run in **borderless** or **windowed** mode. Exclusive fullscreen covers overlays like this one.
+- Widgets appear on your main display only.
+- Perch doesn't inject code into games or modify them. Anti-cheat systems set their own rules though, so check your game's policy if you're unsure.
+- "Hide everything" can't hide your browser's own picture-in-picture window.
+
+## Updates
+
+Perch checks this page about once a day, downloads new versions in the background and installs them the next time it starts. A **!** on the settings gear means one is ready. Each update has to carry the maker's digital signature, or Perch refuses it. You can turn automatic updates off in **Settings**.
+
+## Privacy
+
+Perch has no accounts, ads or tracking. Your settings, notes, colors and play history stay in the `PerchData` folder next to the app, along with any site cookies from the built-in player. Messages are never written to disk. Perch itself goes online only to check for updates here, and the built-in player loads the pages you open in it.
+
+## Remove it
+
+1. If you used the FPS widget, right-click the tray icon and choose **Remove FPS helper**.
+2. If you turned on **Start with Windows**, turn it off in **Settings**.
+3. Quit Perch from the tray icon and delete its folder.
+
+## About
+
+Made by RJD. Written in Rust, using Windows' own graphics and media features to stay light. The open-source components it includes are listed in **Settings > About > Licenses**. The source code isn't published here at the moment.
+
+Found a bug or have an idea? [Open an issue](https://github.com/bo3supersniper/perch/issues) and mention your Windows version and what you were doing.
