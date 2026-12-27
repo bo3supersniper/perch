@@ -18,7 +18,7 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 
 - **Video:** start picture-in-picture in your browser and the player snaps into a spot you choose. It is your browser's own player, so your logins and extensions keep working.
 - **Music:** see what's playing, with play, skip and seek controls. It hides a minute after you pause, and ignores browsers unless you tell it not to.
-- **Message Line:** a Discord message becomes one thin line that fades after a few seconds. Press a shortcut to see the ones you missed. Notifications from other apps appear as small cards.
+- **Message Line:** a Discord message becomes one thin line that fades after a few seconds. Press a shortcut to see the ones you missed. Notifications from other apps appear as small cards. Windows' own pop-ups stay out of the way while Perch shows them.
 - **Volume:** change the volume of each app without opening Windows' mixer.
 - **Mixer:** if you use multicat or OpenWave, move and mute its channels, for yourself or for your stream. It hides when the mixer app is closed.
 
@@ -77,7 +77,7 @@ You can change all of them in **Settings > Shortcuts**.
 
 ## Setting up messages, FPS and the Mixer
 
-**Messages** come from Windows, so notifications need to be on in Windows and in the app that sends them. Perch shows what the notification says. It can't open the conversation or send a reply.
+**Messages** come from Windows, so notifications need to be on in Windows and in the app that sends them. Perch shows what the notification says. It can't open the conversation or send a reply, but everything is still in Windows' notification center. To see Windows' own pop-ups as well, turn off **Hide Windows' own pop-ups** in Settings. Hiding them works when Windows is in English.
 
 **FPS** needs permission once, because Windows only shares frame timing with administrators. When you add the widget, Windows asks you to approve a small helper, which is placed in Program Files. It runs only while the FPS widget is in use, and you can remove it from the tray menu.
 

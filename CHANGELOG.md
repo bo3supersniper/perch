@@ -2,6 +2,16 @@
 
 Bold lines are the key features. Perch shows them once, after it updates.
 
+## 0.4.1 (2026-12-27)
+
+- **No more double notifications.** Windows' own pop-up stays away while Perch shows the same one. Turn this off in Settings.
+
+### Good to know
+
+- Your Windows notification settings aren't changed. Everything still lands in the notification center, and Windows' pop-ups return whenever Perch is closed, hidden or not showing alerts.
+- Buttons in a pop-up, such as a quick reply, are in the notification center instead.
+- This works when Windows is in English. In other languages you may still see both.
+
 ## 0.4.0 (2026-12-27)
 
 - **Mixer widget.** Move and mute your multicat channels without leaving your game. Find it under Media.
