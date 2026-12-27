@@ -2,6 +2,19 @@
 
 Bold lines are the key features. Perch shows them once, after it updates.
 
+## 0.4.0 (2026-12-27)
+
+- **Mixer widget.** Move and mute your multicat channels without leaving your game. Find it under Media.
+- **You and your stream.** Switch between what you hear and what your stream hears.
+- **Muted mic mark.** The red mic dot gets a line through it while your mic is muted in multicat.
+
+### Good to know
+
+- The Mixer needs multicat, or OpenWave which it is based on. If it's already running, quit it once, then click the Mixer in overlay mode to open it linked to Perch.
+- The link is a part of multicat that is normally hidden. It only works when multicat is started that way, so open multicat from Perch each time you want the Mixer.
+- The muted mic mark works while the Mixer widget is on. It follows the microphone multicat manages.
+- Without multicat, the Volume widget still changes the volume of each app.
+
 ## 0.3.0 (2026-12-27)
 
 - **Tidier overlay mode.** Widgets are grouped into Media, Gaming, Alerts and Tools, and themes share one list.
