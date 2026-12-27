@@ -16,9 +16,9 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 
 ### Stay where you are
 
-- **Video:** start picture-in-picture in your browser and the player snaps into a spot you choose. It is your browser's own player, so your logins and extensions keep working. There is also a simple built-in player for YouTube, Twitch or any link, without extensions.
+- **Video:** start picture-in-picture in your browser and the player snaps into a spot you choose. It is your browser's own player, so your logins and extensions keep working.
 - **Music:** see what's playing, with play, skip and seek controls. It hides a minute after you pause, and ignores browsers unless you tell it not to.
-- **Message Line:** each Windows notification becomes one thin line that fades after a few seconds. Press a shortcut to see the ones you missed. Larger cards are available if you prefer them.
+- **Message Line:** a Discord message becomes one thin line that fades after a few seconds. Press a shortcut to see the ones you missed. Notifications from other apps appear as small cards.
 - **Volume:** change the volume of each app without opening Windows' mixer.
 
 ### For games
@@ -40,7 +40,11 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 - **Mic and camera dots:** a red dot while an app is using your microphone, and a blue one for your camera.
 - **System:** CPU, GPU and memory use.
 
-Every widget can be moved, resized and made see-through, and clicks can pass through to the app below. There are five color themes, and widgets can be limited to a single app.
+In overlay mode, widgets are grouped into Media, Gaming, Alerts and Tools, each with simple on and off switches. Every widget can be moved, resized and made see-through, and clicks can pass through to the app below. Widgets can also be limited to a single app.
+
+There are five plain color themes and **Liquid Glass**, which bends whatever is behind each widget. Glass redraws live, so it uses more power, and its widgets don't appear in screenshots or recordings.
+
+![Alerts, a song, a clock, a timer and a frame rate counter as clear glass over a dusk scene and a page of text](images/glass.png)
 
 ![Overlay mode, with outlines and small toolbars around each widget and a dock for adding more](images/arrange.png)
 
@@ -83,11 +87,11 @@ You can change all of them in **Settings > Shortcuts**.
 
 ## Updates
 
-Perch checks this page about once a day, downloads new versions in the background and installs them the next time it starts. A **!** on the settings gear means one is ready. Each update has to carry the maker's digital signature, or Perch refuses it. You can turn automatic updates off in **Settings**.
+Perch checks this page about once a day, downloads new versions in the background and installs them the next time it starts. A **!** on the settings gear means one is ready. After updating, a small card shows the key features, and the full list is in the [update log](CHANGELOG.md). Each update has to carry the maker's digital signature, or Perch refuses it. You can turn automatic updates off in **Settings**.
 
 ## Privacy
 
-Perch has no accounts, ads or tracking. Your settings, notes, colors and play history stay in the `PerchData` folder next to the app, along with any site cookies from the built-in player. Messages are never written to disk. Perch itself goes online only to check for updates here, and the built-in player loads the pages you open in it.
+Perch has no accounts, ads or tracking. Your settings, notes, colors and play history stay in the `PerchData` folder next to the app. Messages are never written to disk. Perch goes online only to check for updates here.
 
 ## Remove it
 

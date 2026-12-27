@@ -1,0 +1,24 @@
+# What changed in Perch
+
+Bold lines are the key features. Perch shows them once, after it updates.
+
+## 0.3.0 (2026-12-27)
+
+- **Tidier overlay mode.** Widgets are grouped into Media, Gaming, Alerts and Tools, and themes share one list.
+- **Liquid Glass.** A new theme that bends what's behind each widget. It uses more power than the others.
+- **Sorted alerts.** Discord messages use the thin line. Other apps get their own cards.
+- **Quiet interface sounds.** Soft ticks for clicks and dragging. Turn them off in Settings.
+
+### Also changed
+
+- The built-in video player is gone. The Video widget works with your browser's own pop-out player, and Perch no longer needs WebView2. Files left by the old player are cleared.
+- Perch shows what's new after an update. You can open it again from Settings > About.
+- `message_apps` in the settings file decides which apps count as messages.
+
+### Good to know
+
+- While Liquid Glass is on, Perch's widgets don't appear in screenshots, recordings or streams.
+
+## 0.2.0 (2026-12-23)
+
+- **First public version.** Widgets for video, music, messages, volume, FPS, colors, notes and more, with a settings panel and automatic updates.
