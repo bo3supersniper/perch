@@ -81,7 +81,7 @@ You can change all of them in **Settings > Shortcuts**.
 
 **Messages** come from Windows, so notifications need to be on in Windows and in the app that sends them. Perch shows what the notification says. It can't open the conversation or send a reply, but everything is still in Windows' notification center. To see Windows' own pop-ups as well, turn off **Hide Windows' own pop-ups** in Settings. Hiding them works when Windows is in English.
 
-**FPS** needs permission once, because Windows only shares frame timing with administrators. When you add the widget, Windows asks you to approve a small helper, which is placed in Program Files. It runs only while the FPS widget is in use, and you can remove it from the tray menu.
+**FPS** needs permission, because Windows only shares frame timing with administrators. Add the widget, or choose **Start FPS** in the tray menu, and Windows asks you to approve it. It then runs until you close Perch, so Windows asks again the next time. Nothing is installed.
 
 **Mixer** needs [multicat](https://github.com/bo3supersniper/multicat) 0.2 or newer, a free audio mixer. Have both open and they link by themselves, with your channels in the order you chose there. In multicat's Settings, under Perch, you can turn the link off or let Perch look without changing anything. It stays on your PC, and Perch only changes levels and mutes. With older versions, and with OpenWave, quit the app and click the Mixer in overlay mode to open it linked.
 
@@ -102,7 +102,7 @@ Perch has no accounts, ads or tracking. Your settings, notes, colors and play hi
 
 ## Remove it
 
-1. If you used the FPS widget, right-click the tray icon and choose **Remove FPS helper**.
+1. If you used FPS in version 0.5.0 or earlier, right-click the tray icon and choose **Remove old FPS helper**, if it is there.
 2. If you turned on **Start with Windows**, turn it off in **Settings**.
 3. Quit Perch from the tray icon and delete its folder.
 

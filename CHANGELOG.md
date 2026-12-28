@@ -2,6 +2,16 @@
 
 Bold lines are the key features. Perch shows them once, after it updates.
 
+## 0.5.1 (2026-12-27)
+
+- **FPS no longer installs anything.** Windows Defender took the old helper for malware and removed Perch, so the helper is gone.
+- **FPS starts when you ask.** Windows asks for permission each time, then FPS runs until you close Perch. Nothing stays behind.
+
+### Good to know
+
+- Start FPS from the tray menu, or click the FPS widget in overlay mode.
+- Earlier versions put a helper in Program Files and a task in Windows' Task Scheduler. Perch removes both the first time you start FPS, or choose Remove old FPS helper in the tray menu.
+
 ## 0.5.0 (2026-12-27)
 
 - **Choose which apps Perch shows over.** Open Show over and pick from the apps you have open. Choose as many as you like.
