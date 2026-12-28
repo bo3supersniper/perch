@@ -2,6 +2,16 @@
 
 Bold lines are the key features. Perch shows them once, after it updates.
 
+## 0.6.1 (2026-12-28)
+
+- **The SimHub dash looks like part of Perch.** It sits in a rounded card in your theme, Liquid Glass included.
+- **SimHub's toolbar stays out of the way.** The card takes the mouse, so the toolbar has no reason to appear.
+- **Drag the dash from anywhere.** In overlay mode you can grab the middle, like any other widget.
+
+### Good to know
+
+- Clicks no longer reach the dash. To use its buttons, switch the widget off for a moment.
+
 ## 0.6.0 (2026-12-28)
 
 - **Your SimHub dash is a Perch widget.** Open any dash in SimHub and it snaps into place. Turn on SimHub in the Gaming list.
