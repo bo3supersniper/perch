@@ -20,7 +20,7 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 - **Music:** see what's playing, with play, skip and seek controls. It hides a minute after you pause, and ignores browsers unless you tell it not to.
 - **Message Line:** a Discord message becomes one thin line that fades after a few seconds. Press a shortcut to see the ones you missed. Notifications from other apps appear as small cards. Windows' own pop-ups stay out of the way while Perch shows them.
 - **Volume:** change the volume of each app without opening Windows' mixer.
-- **Mixer:** if you use multicat or OpenWave, move and mute its channels, for yourself or for your stream. It hides when the mixer app is closed.
+- **Mixer:** move and mute your [multicat](https://github.com/bo3supersniper/multicat) channels, for yourself or for your stream. It hides when multicat is closed.
 
 ![Two views of the Mixer widget over a dusk scene: your own levels with the microphone muted, and the levels your stream hears](images/mixer.png)
 
@@ -40,7 +40,7 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 
 ### Good to know at a glance
 
-- **Mic and camera dots:** a red dot while an app is using your microphone, and a blue one for your camera. With the Mixer on, the red dot gets a line through it while your mic is muted in multicat.
+- **Mic and camera dots:** a red dot while an app is using your microphone, and a blue one for your camera. The red dot gets a line through it while your mic is muted in multicat.
 - **System:** CPU, GPU and memory use.
 
 In overlay mode, widgets are grouped into Media, Gaming, Alerts and Tools, each with simple on and off switches. Every widget can be moved, resized and made see-through, and clicks can pass through to the app below. Widgets can also be limited to a single app.
@@ -81,7 +81,7 @@ You can change all of them in **Settings > Shortcuts**.
 
 **FPS** needs permission once, because Windows only shares frame timing with administrators. When you add the widget, Windows asks you to approve a small helper, which is placed in Program Files. It runs only while the FPS widget is in use, and you can remove it from the tray menu.
 
-**Mixer** needs multicat or OpenWave to be started from Perch, because their link is off otherwise. Quit the app if it's running, open overlay mode, and click the Mixer to start it. The link was made for the Stream Deck and is marked experimental there, but you don't need a Stream Deck. It stays on your PC, and Perch only changes levels and mutes.
+**Mixer** needs [multicat](https://github.com/bo3supersniper/multicat) 0.2 or newer, a free audio mixer. Have both open and they link by themselves, with your channels in the order you chose there. In multicat's Settings, under Perch, you can turn the link off or let Perch look without changing anything. It stays on your PC, and Perch only changes levels and mutes. With older versions, and with OpenWave, quit the app and click the Mixer in overlay mode to open it linked.
 
 ## Limits
 

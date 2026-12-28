@@ -2,6 +2,17 @@
 
 Bold lines are the key features. Perch shows them once, after it updates.
 
+## 0.4.2 (2026-12-27)
+
+- **Links with multicat by itself.** With multicat 0.2 the Mixer connects as soon as both are open, in the order and with the channels you chose there.
+- **Muted mic mark without the Mixer.** The red mic dot gets its line even if you never turn the Mixer on.
+- **A mic dot that means something.** multicat holding your mic no longer lights it. It shows when another app is listening.
+
+### Good to know
+
+- multicat can let Perch look but not touch: in multicat's Settings, under Perch. The Mixer then says "view only".
+- Clicking the Mixer opens multicat, or shows where to get it.
+
 ## 0.4.1 (2026-12-27)
 
 - **No more double notifications.** Windows' own pop-up stays away while Perch shows the same one. Turn this off in Settings.
