@@ -2,6 +2,17 @@
 
 Bold lines are the key features. Perch shows them once, after it updates.
 
+## 0.5.0 (2026-12-27)
+
+- **Choose which apps Perch shows over.** Open Show over and pick from the apps you have open. Choose as many as you like.
+- **Your picks are remembered.** A chosen app stays in the list after it closes, marked "Not open right now".
+
+### Good to know
+
+- Desktop is in the list too, for widgets that show while no app is in front.
+- If none of your chosen apps are open, Perch says which ones it is waiting for instead of just disappearing.
+- An app you had chosen before 0.5.0 is still chosen. The mic and camera dots still show over everything.
+
 ## 0.4.2 (2026-12-27)
 
 - **Links with multicat by itself.** With multicat 0.2 the Mixer connects as soon as both are open, in the order and with the channels you chose there.

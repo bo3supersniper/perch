@@ -43,13 +43,15 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 - **Mic and camera dots:** a red dot while an app is using your microphone, and a blue one for your camera. The red dot gets a line through it while your mic is muted in multicat.
 - **System:** CPU, GPU and memory use.
 
-In overlay mode, widgets are grouped into Media, Gaming, Alerts and Tools, each with simple on and off switches. Every widget can be moved, resized and made see-through, and clicks can pass through to the app below. Widgets can also be limited to a single app.
+In overlay mode, widgets are grouped into Media, Gaming, Alerts and Tools, each with simple on and off switches. Every widget can be moved, resized and made see-through, and clicks can pass through to the app below.
+
+**Show over** in the same bar decides where widgets appear: over every app, or only the ones you pick from the apps you have open. Perch remembers your picks after an app closes, and marks the ones that aren't open right now.
 
 There are five plain color themes and **Liquid Glass**, which bends whatever is behind each widget. Glass redraws live, so it uses more power, and its widgets don't appear in screenshots or recordings.
 
 ![Alerts, a song, a clock, a timer and a frame rate counter as clear glass over a dusk scene and a page of text](images/glass.png)
 
-![Overlay mode, with outlines and small toolbars around each widget and a dock for adding more](images/arrange.png)
+![Overlay mode, with outlines and small toolbars around each widget and the Show over list, where one chosen app is marked as not open right now](images/arrange.png)
 
 <sub>Pictures are drawn by Perch itself, using sample content on made-up backgrounds.</sub>
 
