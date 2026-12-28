@@ -27,6 +27,7 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 ### For games
 
 - **FPS:** frame rate, 1% low and a frame-time graph.
+- **SimHub dash:** open any dash in [SimHub](https://www.simhubdash.com/) and it snaps into a spot you choose. Resize the widget and SimHub redraws the dash to fit. It hides with your other widgets and keeps SimHub's own design and live data.
 - **Recap:** when you close a game, a short card shows how long you played, your average FPS if the FPS widget is on, how many messages arrived and how often you switched away. It recognizes games installed through Steam, Epic, Riot, Xbox, GOG and EA, plus Roblox and Minecraft, and you can add others.
 
 ![The list of missed messages next to a recap card showing 1 hour 24 minutes played, 143 FPS on average and 3 messages](images/after.png)
@@ -43,7 +44,7 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 - **Mic and camera dots:** a red dot while an app is using your microphone, and a blue one for your camera. The red dot gets a line through it while your mic is muted in multicat.
 - **System:** CPU, GPU and memory use.
 
-In overlay mode, widgets are grouped into Media, Gaming, Alerts and Tools, each with simple on and off switches. Every widget can be moved, resized and made see-through, and clicks can pass through to the app below.
+In overlay mode, widgets are grouped into Media, Gaming, Alerts and Tools, each with simple on and off switches. Every widget can be moved and resized. Perch's own widgets can also be made see-through, and let clicks pass through to the app below.
 
 **Show over** in the same bar decides where widgets appear: over every app, or only the ones you pick from the apps you have open. Perch remembers your picks after an app closes, and marks the ones that aren't open right now.
 

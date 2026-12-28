@@ -2,6 +2,18 @@
 
 Bold lines are the key features. Perch shows them once, after it updates.
 
+## 0.6.0 (2026-12-28)
+
+- **Your SimHub dash is a Perch widget.** Open any dash in SimHub and it snaps into place. Turn on SimHub in the Gaming list.
+- **It scales as you resize it.** Drag the corner and SimHub redraws the dash at that size, always in its own shape.
+- **It hides with your other widgets.** The hide shortcut and Show over work on it too.
+
+### Good to know
+
+- It is SimHub's own window, so the design and live data stay SimHub's. Opacity and click-through can't be changed from Perch.
+- With several dashes open, Perch places the biggest one.
+- If SimHub runs as administrator, Windows won't let Perch move its dashes. Perch says so in the widget.
+
 ## 0.5.1 (2026-12-27)
 
 - **FPS no longer installs anything.** Windows Defender took the old helper for malware and removed Perch, so the helper is gone.
