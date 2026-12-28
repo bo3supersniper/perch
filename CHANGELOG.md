@@ -2,6 +2,15 @@
 
 Bold lines are the key features. Perch shows them once, after it updates.
 
+## 0.6.2 (2026-12-28)
+
+- **Click a SimHub dash to turn its page.** Works on dashes made for it, such as one that swaps its map for car health.
+
+### Good to know
+
+- Perch gives SimHub the page number as `External.Perch.Page`. Any dash can use it: it starts at 0 and goes up by one with each click.
+- On other dashes, clicks still do nothing. SimHub's own buttons for changing screens work as before.
+
 ## 0.6.1 (2026-12-28)
 
 - **The SimHub dash looks like part of Perch.** It sits in a rounded card in your theme, Liquid Glass included.

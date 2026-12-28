@@ -27,7 +27,7 @@ Perch puts those small things on top instead. It is a set of lightweight widgets
 ### For games
 
 - **FPS:** frame rate, 1% low and a frame-time graph.
-- **SimHub dash:** open any dash in [SimHub](https://www.simhubdash.com/) and it snaps into a rounded card that matches your theme. Resize the widget and SimHub redraws the dash to fit. It hides with your other widgets and keeps SimHub's own design and live data.
+- **SimHub dash:** open any dash in [SimHub](https://www.simhubdash.com/) and it snaps into a rounded card that matches your theme. Resize the widget and SimHub redraws the dash to fit. It hides with your other widgets and keeps SimHub's own design and live data. Dashes made for it turn their page when you click them.
 - **Recap:** when you close a game, a short card shows how long you played, your average FPS if the FPS widget is on, how many messages arrived and how often you switched away. It recognizes games installed through Steam, Epic, Riot, Xbox, GOG and EA, plus Roblox and Minecraft, and you can add others.
 
 ![The list of missed messages next to a recap card showing 1 hour 24 minutes played, 143 FPS on average and 3 messages](images/after.png)
